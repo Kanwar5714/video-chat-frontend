@@ -16,7 +16,8 @@ function Room() {
   const peerConnection = useRef(null);
   const navigate = useNavigate();
 
-  useEffect(() => {
+
+ useEffect(() => {
     async function initMediaAndJoin() {
       try {
         const stream = await navigator.mediaDevices.getUserMedia({
